@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube Video Downloader - Save Videos and Shorts | ClipFetch</title><meta name="description" content="Paste a public YouTube or Shorts link and download it as MP4."><link rel="canonical" href="https://clipfetch.62.238.18.85.sslip.io/youtube-video-downloader/">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px;line-height:1.5}input{width:100%;padding:12px;font-size:16px;box-sizing:border-box}button{margin-top:8px;padding:12px 20px;font-size:16px}#out{margin-top:16px}footer{margin-top:40px;font-size:13px;color:#666}</style></head>
+<body><h1>YouTube Video Downloader - Save Videos and Shorts</h1><p>Paste a public YouTube or Shorts link and download it as MP4.</p>
+<form id="f"><input id="u" type="url" placeholder="Paste video link here" required><button>Download</button></form><div id="out"></div>
+<p><a href='/x-video-downloader/'>X video downloader</a> · <a href='/youtube-video-downloader/'>YouTube video downloader</a> · <a href='/instagram-reels-downloader/'>Instagram Reels downloader</a></p><h2>How to download a YouTube video</h2><p>Tap Share under the video, then Copy link. Paste it above and press Download.</p>
+<footer>Only download content you own or have permission to use. Not affiliated with Instagram or Meta. <a href="/privacy.html">Privacy</a></footer>
+<script>document.getElementById('f').onsubmit=async e=>{e.preventDefault();const o=document.getElementById('out');o.textContent='...';
+try{const r=await fetch('/api/resolve?url='+encodeURIComponent(document.getElementById('u').value));const j=await r.json();o.innerHTML=j.dl?'<p>'+j.title+'</p><a href="'+j.dl+'">Download MP4</a>':'<p>'+(j.error||'Error')+'</p>'}catch(x){o.textContent='Backend not connected yet.'}}</script></body></html>
