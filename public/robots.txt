@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clipfetch.62.238.18.85.sslip.io/sitemap.xml
